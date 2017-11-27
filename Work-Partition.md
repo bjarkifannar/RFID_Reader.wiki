@@ -1,6 +1,6 @@
 # Bjarki Fannar Snorrason
   
-Bjarki didn't do shit...
+Primarily worked on the code. 
 
 # Styrmir Óli Þorsteinsson
 
@@ -18,13 +18,21 @@ Helped work on the code.
  - We divided to try to make a prototype of the project, this is just going to be a basic wooden box that is going to 
    house the Raspberry Pi and the screen that the user can see
 ##### 15/11/2017
- - bought materials for the construction of the box.
+ - Bought materials for the construction of the box.
  - Worked on adding to the code, got the add_user function working. 
  - Worked on ironing out the code and there were talks about about the UI of the project.
 ##### 16/11/2017
+ - Added the UI for the project, worked on adding a timetable of the screen.
 ##### 18/11/2017
-
+ - Worked on making the box, got most of it done still need to get more things and cut out a part of the screen to fit in.
 ##### 20/11/2017
+ - Continued working on the UI.
 ##### 21/11/2017
+ - Finished the Ui part of the project, now the user can see the timetable and the pop up for the user then he tries to 
+   use the RFID reader
 ##### 23/11/2017
+ - Working a bit on the UI, trying to make it a little bit better. 
 ##### 25/11/2017
+ - Didn't do much today but we are very happy about the UI and the look of it at the moment.
+##### 27/11/2017
+ Working on the code, trying to trim it a bit.
