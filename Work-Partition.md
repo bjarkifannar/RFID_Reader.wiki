@@ -35,4 +35,4 @@ Helped work on the code.
 ##### 25/11/2017
  - Didn't do much today but we are very happy about the UI and the look of it at the moment.
 ##### 27/11/2017
- Working on the code, trying to trim it a bit.
+ - Working on the code, trying to trim it a bit.
