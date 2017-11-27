@@ -2,6 +2,7 @@ Hardware Page
 
 Raspberry Pi
 We are using a Raspberry Pi for the computing part of the project.
+The raspberry pi is a small computer that can be used. We decided to uses the raspberry pi over the arduino as it has more features that we can use, other programming languages and more power to handle the requests.
 
 ![Raspberry Pi](http://media.rs-online.com/t_large/F8111284-01.jpg)
 
@@ -15,4 +16,6 @@ Screen
 Box for the screen
 
 Legacy
+
 We have tested other hardware with this project, like Arduino.
+Arduino is also a small computer that can be used with the rfid reader, the downsite of using the arduino is that it uses C and only C as its main programing language.
