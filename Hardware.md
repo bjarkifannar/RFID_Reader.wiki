@@ -1,4 +1,4 @@
-Hardware Page
+# Hardware Page
 
 Raspberry Pi
 We are using a Raspberry Pi for the computing part of the project.
@@ -14,7 +14,11 @@ We're using a MFRC522 RFID reader with the raspberry pi and this reader can also
 
 Screen
 
+We're using a screen that we picked up from a flee market. 
+
 Box for the screen
+
+The box that we're using is a custom made box that has been made to fit the screen and the Raspberry Pi.
 
 Legacy
 
