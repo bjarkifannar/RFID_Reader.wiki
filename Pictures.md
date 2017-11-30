@@ -1,0 +1,5 @@
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/img1.jpg)
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/img2.jpg)
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/img3.jpg)
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/img4.jpg)
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/img5.jpg)
