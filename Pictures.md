@@ -11,3 +11,5 @@
 ![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/make5.jpg)
 ![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/make6.jpg)
 ![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/box1.jpg)
+## Diagram of the pi and the reader connection
+![](https://github.com/bjarkifannar/RFID_Reader/blob/master/WikiPictures/pidis.png)
