@@ -36,3 +36,10 @@ Helped work on the code.
  - Didn't do much today but we are very happy about the UI and the look of it at the moment.
 ##### 27/11/2017
  - Working on the code, trying to trim it a bit.
+##### 02/12/2017
+ - Trying something new with the screen, trying to make it more compact.
+##### 03/12/2017
+ - Found a portable DVD player and trying use that screen.
+ - Portable DVD player screen broke.
+#### 04/12/2017
+ - Trying ssh to the Raspberry Pi. 
