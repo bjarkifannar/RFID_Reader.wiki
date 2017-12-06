@@ -11,3 +11,5 @@ Uses for this code is to show the user what time is in the class room and if the
 #### Future plans
 
 There are some future plans for the project, like make a more slime prototype that can be mounted on the wall and controlled remotely using the internet or closed LAN.
+
+[Video](https://www.youtube.com/watch?v=ZVUhrT2py7U)
